@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Avara Sanctuary — Modern Tropical Villas &amp; Private Residence</title>
+  <meta name="description" content="Hunian modern tropis dan vila eksklusif dengan pemandangan pegunungan, legalitas SHM & PBG siap balik nama, serta simulasi KPR interaktif." />
+
+  <!-- Anti-Flash Theme Script -->
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem('avara-property-theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+        document.documentElement.classList.add('dark');
+      } else {
+        document.documentElement.classList.remove('dark');
+      }
+    })();
+  </script>
+
+  <!-- Google Fonts: Playfair Display + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            alabaster: '#FAF8F5',
+            limestone: '#F1ECE4',
+            timber: '#1A1917',
+            obsidian: '#111110',
+            obsidianCard: '#1B1A18',
+            bronze: {
+              50: '#FAF5F0',
+              100: '#F2E5D7',
+              400: '#CFA37E',
+              500: '#B0825A',
+              600: '#946843',
+              700: '#755032',
+            },
+            olive: {
+              600: '#4A5D4E',
+              700: '#39493D',
+            }
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="./css/style.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-alabaster text-timber dark:bg-obsidian dark:text-stone-100 font-sans antialiased selection:bg-bronze-500 selection:text-white overflow-x-hidden transition-colors duration-300">
+  <div id="app"></div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

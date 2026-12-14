@@ -1,0 +1,115 @@
+{
+  "brand": {
+    "name": "Avara Sanctuary",
+    "tagline": "Modern Tropical Villas & Private Residence",
+    "location": "Jl. Kaliurang Km 12, Sleman – Koridor Merapi",
+    "developer": "PT Avara Graha Nusantara",
+    "whatsapp": "6281234567890",
+    "heroImage": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1400&q=80",
+    "highlights": [
+      { "label": "Harga Perdana", "value": "Mulai Rp 1,45 M" },
+      { "label": "Legalitas", "value": "SHM & PBG Ready" },
+      { "label": "Total Kawasan", "value": "24 Unit Eksklusif" }
+    ]
+  },
+  "units": [
+    {
+      "id": "avana",
+      "tabLabel": "Tipe Avana",
+      "name": "Avana Courtyard Villa",
+      "category": "1 Lantai • Private Plunge Pool",
+      "price": 1450000000,
+      "priceFormatted": "Rp 1.450.000.000",
+      "landArea": "120 m²",
+      "buildingArea": "85 m²",
+      "bedrooms": "2 Kamar Tidur",
+      "bathrooms": "2 Kamar Mandi",
+      "carport": "1 Mobil + Motor",
+      "description": "Dirancang dengan konsep open-plan tropis yang menyatukan ruang keluarga langsung ke taman dalam dan plunge pool pribadi. Cocok sebagai hunian pasangan muda maupun investasi passive income vila sewa.",
+      "features": [
+        "Ceiling ruang utama setinggi 4,2 meter",
+        "Private plunge pool & dek kayu ulin",
+        "Smart door lock & instalasi water heater",
+        "Dapur bersih dengan island batu granit"
+      ],
+      "exteriorImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+      "interiorImage": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "bhumi",
+      "tabLabel": "Tipe Bhumi",
+      "name": "Bhumi Mezzanine Residence",
+      "category": "2 Lantai • Family Garden",
+      "price": 2150000000,
+      "priceFormatted": "Rp 2.150.000.000",
+      "landArea": "160 m²",
+      "buildingArea": "145 m²",
+      "bedrooms": "3 Kamar Tidur",
+      "bathrooms": "3 Kamar Mandi",
+      "carport": "2 Mobil (Side-by-Side)",
+      "description": "Hunian keluarga dua lantai dengan fasad kisi kayu alami dan bukaan kaca lebar yang memaksimalkan pencahayaan alami serta sirkulasi udara silang sepanjang hari.",
+      "features": [
+        "Master bedroom dilengkapi walk-in closet & balkon",
+        "Area kerja / ruang baca di lantai dua",
+        "Taman belakang luas untuk area BBQ keluarga",
+        "Jaringan listrik & fiber optik bawah tanah"
+      ],
+      "exteriorImage": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80",
+      "interiorImage": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "meru",
+      "tabLabel": "Tipe Meru",
+      "name": "Meru Signature Estate",
+      "category": "2 Lantai + Rooftop • Infinity Pool",
+      "price": 3200000000,
+      "priceFormatted": "Rp 3.200.000.000",
+      "landArea": "240 m²",
+      "buildingArea": "210 m²",
+      "bedrooms": "4 + 1 Kamar Tidur",
+      "bathrooms": "4 Kamar Mandi",
+      "carport": "2 Mobil + EV Charger Ready",
+      "description": "Tipe flagship dengan posisi sudut terbaik dan dek atap menghadap lanskap pegunungan. Dilengkapi kolam renang pribadi, ruang tamu double-height, serta area servis terpisah.",
+      "features": [
+        "Private infinity swimming pool (3 × 7 meter)",
+        "Rooftop lounge deck dengan panorama pegunungan",
+        "Akses terpisah untuk area servis & asisten rumah tangga",
+        "Panel surya atap (Solar Hybrid System 3.300 Wp)"
+      ],
+      "exteriorImage": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+      "interiorImage": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=80"
+    }
+  ],
+  "amenities": [
+    {
+      "icon": "shield-check",
+      "title": "One-Gate Security 24/7",
+      "desc": "Sistem akses kartu penghuni, CCTV perimeter terintegrasi, dan patroli keamanan non-stop."
+    },
+    {
+      "icon": "trees",
+      "title": "Botanical & Jogging Trail",
+      "desc": "40% area kawasan dialokasikan sebagai ruang terbuka hijau dengan jalur lari teduh."
+    },
+    {
+      "icon": "waves",
+      "title": "Private Clubhouse & Lounge",
+      "desc": "Fasilitas ruang temu penghuni, co-working lounge, dan kolam komunal berair jernih."
+    },
+    {
+      "icon": "cable",
+      "title": "Underground Utilities",
+      "desc": "Seluruh jaringan kabel listrik, drainase tertutup, dan fiber optik ditanam rapi di bawah tanah."
+    },
+    {
+      "icon": "zap",
+      "title": "EV Charging Ready",
+      "desc": "Dukungan instalasi daya pengisian kendaraan listrik di setiap unit maupun area clubhouse."
+    },
+    {
+      "icon": "key-round",
+      "title": "Rental Management Service",
+      "desc": "Opsi pengelolaan sewa profesional bagi pemilik yang menjadikan unit sebagai aset investasi."
+    }
+  ]
+}
